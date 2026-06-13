@@ -1,0 +1,22 @@
+.nav-link.active{
+    color: #0dcaf0 !important;
+    font-weight: bold;
+}
+
+.card{
+    transition: 0.3s;
+}
+.card:hover{
+    transform: translateY(-10px);
+}
+.card img{
+    height: 220px;
+    object-fit: cover;
+}
+.hero-img:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.progress-bar{
+    animation: fillbar 2s;
+}
